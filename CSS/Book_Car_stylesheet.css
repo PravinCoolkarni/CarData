@@ -1,0 +1,38 @@
+
+@media (max-width: 767.98px) {
+    #location {
+        display: none !important;
+    }
+    #locationLink {
+        display: block !important;
+    }
+}
+
+@media (min-width: 1400px) {
+    #location iframe{
+        width: 60vw;
+        height: 60vh;
+    }
+
+}
+
+#locationLink {
+    display: none;
+}
+
+.showroomElement{
+    align-items: center; 
+    text-align: center;   
+}
+
+
+.Footer{
+    /* width: 100%; */
+    bottom: 0;
+    position: absolute;
+    /* height: 20vh; */
+    background-color: antiquewhite;
+    /* border: 2px solid antiquewhite; */
+    text-align: center;
+  }
+  

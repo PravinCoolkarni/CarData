@@ -1,0 +1,42 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.brand {
+    display: flex;
+    /* flex-wrap: wrap; */
+    flex-direction: row;
+}
+
+.brand1 {
+    width: 70%;
+    margin: 3%;
+
+}
+
+.brand2 {
+    width: 30%;
+    margin: 3%;
+}
+
+.brand2 img {
+    border-radius: 50px;
+    border: 4px solid black;
+    width: 350px;
+    height: 200px;
+}
+
+.brand_list_heading{
+    margin: 2%;
+}
+
+@media screen and (max-width: 992px) {
+    .brand {
+        display: flex;
+        /* flex-wrap: wrap; */
+        flex-direction: column;
+    }
+  
+  }
+  

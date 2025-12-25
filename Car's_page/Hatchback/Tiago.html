@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../../CSS/Index_stylesheet.css" type="text/css">
+  <link rel="stylesheet" href="../../CSS/CarPage_Stylesheet.css" type="text/css">
+  <link rel="stylesheet" href="../../bootstrap-5.2.1-dist/css/bootstrap.min.css">
+  <link rel="shortcut icon" href="../../Img/favicon_io/favicon.ico" type="image/x-icon">
+  <title>Car Data-Tiago</title>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-lg-top">
+    <div class="container-fluid">
+      <!-- Left side: Image -->
+      <img src="../../Img/favicon_io/favicon-32x32.png" alt="" class="navbar-brand">
+  
+      <!-- Toggler on the right side -->
+      <button class="navbar-toggler ms-auto hide-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+        aria-label="Toggle navigation" id="hide-toggler">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+  
+      <!-- Collapsible navbar -->
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="../../index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="../../new.html">New</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="../../Book_Car.html">Book a Car</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="../../aboutus.html">About Us</a>
+          </li>
+        </ul>
+  
+        <!-- Dropdown on the right -->
+        <div class="dropdown">
+          <button class="btn btn-secondary btn-lg btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Select a Brand
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="../../Brand/hyundai.html">Hyundai</a></li>
+            <li><a class="dropdown-item" href="../../Brand/kia.html">Kia</a></li>
+            <li><a class="dropdown-item" href="../../Brand/mahindra.html">Mahindra</a></li>
+            <li><a class="dropdown-item" href="../../Brand/suzuki.html">Suzuki</a></li>
+            <li><a class="dropdown-item" href="../../Brand/tata.html">Tata</a></li>
+            <li><a class="dropdown-item" href="../../Brand/toyato.html">Toyota</a></li>
+            <li><a class="dropdown-item" href="../../Brand/volkswagen.html">Volkswagen</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="carousel car-carousel">
+    <div class="slider-container">
+      <div class="slider">
+        <img class="slider-image" src="../../Img/CarPage/Hatchback/Tiago/Tiago-1.jpg" alt="">
+      </div>
+
+      <div class="slider">
+        <img class="slider-image" src="../../Img/CarPage/Hatchback/Tiago/2.webp" alt="">
+      </div>
+
+      <div class="slider">
+        <img class="slider-image" src="../../Img/CarPage/Hatchback/Tiago/3.JPG" alt="">
+      </div>
+
+      <div class="slider">
+        <img class="slider-image" src="../../Img/CarPage/Hatchback/Tiago/4.JPG" alt="">
+      </div>
+
+      <div class="slider">
+        <img class="slider-image" src="../../Img/CarPage/Hatchback/Tiago/5.JPG" alt="">
+      </div>
+
+      <div class="slider">
+        <img class="slider-image" src="../../Img/CarPage/Hatchback/Tiago/6.JPG" alt="">
+      </div>
+
+      <span class="arrow prev" onclick="controller(-1)">&#10094</span>
+      <span class="arrow next" onclick="controller(1)">&#10095</span>
+    </div>
+  </div>
+
+  <h4 class="tableHeading">Tiago</h4>
+
+<!-- Basic Information -->
+<div class="container-fluid">
+  <p><b>Basic Information</b></p>
+  <table class="table table-bordered table-hover tb container-xl">
+      <tr class="row">
+          <th class="col">Model</th>
+          <td class="col">XE</td>
+          <td class="col">XM</td>
+          <td class="col">XT</td>
+          <td class="col">XZ+</td>
+      </tr>
+      <tr class="row">
+          <th class="col">Ex-Showroom Price</th>
+          <td class="col">5.65 Lakhs</td>
+          <td class="col">6.00 Lakhs</td>
+          <td class="col">6.40 Lakhs</td>
+          <td class="col">7.30 Lakhs</td>
+      </tr>
+      <tr class="row">
+          <th class="col">Fuel Type</th>
+          <td class="col">Petrol</td>
+          <td class="col">Petrol</td>
+          <td class="col">Petrol</td>
+          <td class="col">Petrol</td>
+      </tr>
+      <tr class="row">
+          <th class="col">Tyre Size</th>
+          <td class="col">175/65 R14</td>
+          <td class="col">175/65 R14</td>
+          <td class="col">175/65 R14</td>
+          <td class="col">175/65 R14</td>
+      </tr>
+      <tr class="row">
+          <th class="col">Boot Space</th>
+          <td class="col">242 Liters</td>
+          <td class="col">242 Liters</td>
+          <td class="col">242 Liters</td>
+          <td class="col">242 Liters</td>
+      </tr>
+  </table>
+</div>
+
+<!-- Engine -->
+<button class="button-para" data-bs-toggle="collapse" href="#Engine" role="button" aria-expanded="false" aria-controls="Engine" id="buttonInnerText1"></button>
+<div class="collapse" id="Engine">
+  <div class="table-responsive-md container-fluid">
+      <table class="table table-bordered table-hover tb container-xl">
+          <tr class="row">
+              <th class="col">Engine Type</th>
+          <td class="col">1.2L Revotron</td>
+          <td class="col">1.2L Revotron</td>
+          <td class="col">1.2L Revotron</td>
+          <td class="col">1.2L Revotron</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Engine Displacement</th>
+              <td class="col">1199 cc</td>
+              <td class="col">1199 cc</td>
+              <td class="col">1199 cc</td>
+              <td class="col">1199 cc</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Max Power</th>
+          <td class="col">85 bhp @ 6000 rpm</td>
+          <td class="col">85 bhp @ 6000 rpm</td>
+          <td class="col">85 bhp @ 6000 rpm</td>
+          <td class="col">85 bhp @ 6000 rpm</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Max Torque</th>
+              <td class="col">113 Nm @ 3300 rpm</td>
+              <td class="col">113 Nm @ 3300 rpm</td>
+              <td class="col">113 Nm @ 3300 rpm</td>
+              <td class="col">113 Nm @ 3300 rpm</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Number of Cylinder</th>
+              <td class="col">3</td>
+              <td class="col">3</td>
+              <td class="col">3</td>
+              <td class="col">3</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Emission Norm Compliance</th>
+              <td class="col">BS VI</td>
+              <td class="col">BS VI</td>
+              <td class="col">BS VI</td>
+              <td class="col">BS VI</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Mileage</th>
+          <td class="col">20.09 kmpl</td>
+          <td class="col">20.09 kmpl</td>
+          <td class="col">20.09 kmpl</td>
+          <td class="col">19.00 kmpl</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Transmission</th>
+              <td class="col">Manual</td>
+              <td class="col">Manual</td>
+              <td class="col">Manual</td>
+              <td class="col">Automatic</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Gear Box</th>
+              <td class="col">5-Speed</td>
+              <td class="col">5-Speed</td>
+              <td class="col">5-Speed</td>
+              <td class="col">5-Speed</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Fuel Tank Capacity</th>
+              <td class="col">35 Liters</td>
+              <td class="col">35 Liters</td>
+              <td class="col">35 Liters</td>
+              <td class="col">35 Liters</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Kerb Weight</th>
+              <td class="col">950 Kg</td>
+              <td class="col">950 Kg</td>
+              <td class="col">950 Kg</td>
+              <td class="col">950 Kg</td>
+          </tr>
+      </table>
+  </div>
+</div>
+
+<!-- Performance -->
+<button class="button-para" data-bs-toggle="collapse" href="#Performance" role="button" aria-expanded="false" aria-controls="Performance" id="buttonInnerText2"></button>
+<div class="collapse" id="Performance">
+  <div class="table-responsive-md container-fluid">
+      <table class="table table-bordered table-hover tb container-xl">
+          <tr class="row">
+              <th class="col">Fuel Type</th>
+              <td class="col">Petrol</td>
+              <td class="col">Petrol</td>
+              <td class="col">Petrol</td>
+              <td class="col">Petrol</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Fuel Capacity</th>
+              <td class="col">35 Liters</td>
+              <td class="col">35 Liters</td>
+              <td class="col">35 Liters</td>
+              <td class="col">35 Liters</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Mileage</th>
+          <td class="col">20.09 Kmpl</td>
+          <td class="col">20.09 Kmpl</td>
+          <td class="col">20.09 Kmpl</td>
+          <td class="col">19.00 Kmpl</td>
+          </tr>
+      </table>
+  </div>
+</div>
+
+<!-- Suspension -->
+<button class="button-para" data-bs-toggle="collapse" href="#Suspension" role="button" aria-expanded="false" aria-controls="Suspension" id="buttonInnerText3"></button>
+<div class="collapse" id="Suspension">
+  <div class="table-responsive-md container-fluid">
+      <table class="table table-bordered table-hover tb container-xl">
+          <tr class="row">
+              <th class="col">Suspension Front</th>
+              <td class="col">Independent Coils</td>
+              <td class="col">Independent Coils</td>
+              <td class="col">Independent Coils</td>
+              <td class="col">Independent Coils</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Suspension Rear</th>
+              <td class="col">Semi-Trailing Arm</td>
+              <td class="col">Semi-Trailing Arm</td>
+              <td class="col">Semi-Trailing Arm</td>
+              <td class="col">Semi-Trailing Arm</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Brakes Front</th>
+              <td class="col">Disc</td>
+              <td class="col">Disc</td>
+              <td class="col">Disc</td>
+              <td class="col">Disc</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Brakes Rear</th>
+              <td class="col">Drum</td>
+              <td class="col">Drum</td>
+              <td class="col">Drum</td>
+              <td class="col">Drum</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Turning Radius</th>
+              <td class="col">4.9 meters</td>
+              <td class="col">4.9 meters</td>
+              <td class="col">4.9 meters</td>
+              <td class="col">4.9 meters</td>
+          </tr>
+      </table>
+  </div>
+</div>
+
+<!-- Features -->
+<button class="button-para" data-bs-toggle="collapse" href="#Features" role="button" aria-expanded="false" aria-controls="Features" id="buttonInnerText4"></button>
+<div class="collapse" id="Features">
+  <div class="table-responsive-md container-fluid">
+      <table class="table table-bordered table-hover tb container-xl">
+          <tr class="row">
+              <th class="col">Power Steering</th>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Power Windows</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Central Locking</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">AC</th>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Music System</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Leather Seats</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+      </table>
+  </div>
+</div>
+
+<!-- Exterior -->
+<button class="button-para" data-bs-toggle="collapse" href="#Exterior" role="button" aria-expanded="false" aria-controls="Exterior" id="buttonInnerText5"></button>
+<div class="collapse" id="Exterior">
+  <div class="table-responsive-md container-fluid">
+      <table class="table table-bordered table-hover tb container-xl">
+          <tr class="row">
+              <th class="col">Alloy Wheels</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Fog Lights</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Sunroof</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Body-Colored Bumpers</th>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Chrome Grille</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+      </table>
+  </div>
+</div>
+
+<!-- Comfort -->
+<button class="button-para" data-bs-toggle="collapse" href="#Comfort" role="button" aria-expanded="false" aria-controls="Comfort" id="buttonInnerText6"></button>
+<div class="collapse" id="Comfort">
+  <div class="table-responsive-md container-fluid">
+      <table class="table table-bordered table-hover tb container-xl">
+          <tr class="row">
+              <th class="col">Adjustable Steering</th>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Cruise Control</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Climate Control</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Leather Steering Wheel</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Front Armrest</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+      </table>
+  </div>
+</div>
+
+<!-- Safety -->
+<button class="button-para" data-bs-toggle="collapse" href="#Safety" role="button" aria-expanded="false" aria-controls="Safety" id="buttonInnerText7"></button>
+<div class="collapse" id="Safety">
+  <div class="table-responsive-md container-fluid">
+      <table class="table table-bordered table-hover tb container-xl">
+          <tr class="row">
+              <th class="col">ABS</th>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Airbags</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Rear Parking Sensors</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Rear Camera</th>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#215;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+          <tr class="row">
+              <th class="col">Child Safety Locks</th>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+              <td class="col">&#10003;</td>
+          </tr>
+      </table>
+  </div>
+</div>
+
+
+
+  <div class="bookcar">
+    <button onclick="myFunction()" class="btn btn-outline-primary btn-lg">Book a Car</button>
+  </div>
+
+  <footer class="Footer container-fluid">
+    <br>
+    <br>
+    <p>
+      Designed by <a href="mailto:pravinkulkarni440@gmail.com">pravin kulkarni</a>
+      <br>
+      Copyright &#169; By Car Data
+    </p>
+    <br>
+
+  </footer>
+
+  <script src="../../bootstrap-5.2.1-dist/js/bootstrap.bundle.min.js" type="text/javascript"></script>
+  <script src="../../JavaScript/Car_Script.js" type="text/javascript"></script>
+  <script src="../../JavaScript/Index_Script.js" type="text/javascript"></script>
+</body>
+
+</html>

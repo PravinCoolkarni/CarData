@@ -1,0 +1,23 @@
+.new-image img {
+  width: 30vw;
+  height: 30vh;
+  border: 2px solid black;
+}
+
+@media (max-width: 992px) {
+  .new-image img {
+    width: 90vw;
+    height: 40vh;
+  }
+}
+
+
+.Footer {
+  /* width: 100%; */
+  bottom: 0;
+  /* height: 20vh; */
+  background-color: antiquewhite;
+  /* border: 2px solid antiquewhite; */
+  text-align: center;
+}
+
